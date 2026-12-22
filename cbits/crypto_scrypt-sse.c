@@ -31,7 +31,7 @@
 #include <sys/mman.h>
 #endif
 
-#include <emmintrin.h>
+#include "sse2compat.h"
 #include <errno.h>
 #include <stdint.h>
 #include <stdlib.h>

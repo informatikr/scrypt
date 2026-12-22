@@ -27,6 +27,7 @@ extra-source-files:
     README.markdown,
     cbits/crypto_scrypt.h,
     cbits/sha256.h,
+    cbits/sse2compat.h,
     cbits/sysendian.h
 
 source-repository head
@@ -46,7 +47,8 @@ library
     ghc-prof-options: -auto-all
 
     c-sources: cbits/crypto_scrypt-sse.c, cbits/sha256.c
-    cc-options: -msse2
+    if arch(i386) || arch(x86_64)
+        cc-options: -msse2
     include-dirs: cbits
     includes: crypto_scrypt.h
     install-includes: crypto_scrypt.h
