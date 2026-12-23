@@ -7,7 +7,7 @@ copyright:      Copyright 2011 Falko Peters
 author:         Falko Peters <falko.peters@gmail.com>
 maintainer:     David Himmelstrup <lemmih@gmail.com>, Falko Peters <falko.peters@gmail.com>
 stability:      experimental
-cabal-version:  >= 1.8
+cabal-version:  >= 1.10
 homepage:       http://github.com/informatikr/scrypt
 bug-reports:    http://github.com/informatikr/scrypt/issues
 build-type:     Simple
@@ -37,6 +37,7 @@ source-repository head
 library
     exposed-modules: Crypto.Scrypt
     hs-source-dirs: src
+    default-language: Haskell2010
     build-depends:
         base == 4.*,
         base64-bytestring >= 0.1,
@@ -56,6 +57,7 @@ library
 test-suite scrypt-test
     type: exitcode-stdio-1.0
     hs-source-dirs: test
+    default-language: Haskell2010
     main-is: Test.hs
     build-depends:
         scrypt,
