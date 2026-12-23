@@ -5,7 +5,7 @@ license-file:   LICENSE
 category:       Cryptography
 copyright:      Copyright 2011 Falko Peters
 author:         Falko Peters <falko.peters@gmail.com>
-maintainer:     Falko Peters <falko.peters@gmail.com>
+maintainer:     David Himmelstrup <lemmih@gmail.com>, Falko Peters <falko.peters@gmail.com>
 stability:      experimental
 cabal-version:  >= 1.8
 homepage:       http://github.com/informatikr/scrypt
